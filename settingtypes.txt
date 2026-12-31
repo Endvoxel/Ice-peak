@@ -1,0 +1,16 @@
+# Let Ice_peak change the sky (colours, stars, moon) inside its biomes.
+# Turn off if another sky mod should stay in control.
+ice_peak_sky (Ice_peak manages the sky) bool true
+
+# Boss model size. Entity meshes are usually 10 units per node.
+# If the bosses look 10x too small or too big, change this (1 or 10).
+ice_peak_mesh_unit (Boss mesh unit) float 10
+
+# Chance (0-1) that a newly generated Ice Hood chunk gets an arena.
+ice_peak_arena_chance (Arena chance per chunk) float 0.15
+
+# Queen altar: roughly 1 spawn attempt per this many minutes while a player is near.
+ice_peak_queen_spawn_chance (Queen spawn rarity) int 10
+
+# Snowy Warden: 1 in N chance per minute for a player standing in Snow Shine.
+ice_peak_warden_spawn_chance (Warden spawn rarity) int 12
